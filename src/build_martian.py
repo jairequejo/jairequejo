@@ -1,6 +1,6 @@
 from pathlib import Path
 import xml.etree.ElementTree as ET,json
-root=Path('/home/jair/projects/aurora-agents/reports/tasks/github-ciclope-20261130');out=root/'outputs';out.mkdir(exist_ok=True)
+out=Path(__file__).resolve().parent.parent;out.joinpath('assets').mkdir(exist_ok=True)
 def show(n):
  a=n/7;b=(n+1)/7
  if n==0:return f'<animate attributeName="opacity" values="1;0;0" keyTimes="0;{b:.6f};1" dur="56s" repeatCount="indefinite" calcMode="discrete"/>'
