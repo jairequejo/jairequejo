@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/dopamine/hero-martian.gif" alt="Hola, soy Jair Requejo. Martian presenta programación, diseño 3D, impresión y Copa Cajamarca." width="900" />
+  <img src="assets/dopamine/hero-martian.gif" alt="Hola, soy Jair Requejo. Martian presenta código, IA, IoT, electrónica, diseño e impresión 3D y Copa Cajamarca." width="900" />
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/dopamine/01-idea-codigo.gif" alt="Martian convierte una idea en código" width="100%" /></td>
+    <td width="50%"><img src="assets/dopamine/01-coder-ia.gif" alt="Martian trabaja con código e IA" width="100%" /></td>
     <td width="50%"><img src="assets/dopamine/02-debug.gif" alt="Martian encuentra y corrige un error" width="100%" /></td>
   </tr>
   <tr>
