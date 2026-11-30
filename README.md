@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Jair Requejo</h1>
 
 <p align="center">
-  <img src="assets/ciclope.gif" alt="Cíclope animado saltando" width="192" height="208" />
+  <img src="assets/martian-animado.gif" alt="Martian saluda, corre, salta, da volteretas y atraviesa portales" width="360" height="250" />
 </p>
